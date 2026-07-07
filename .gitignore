@@ -1,0 +1,10 @@
+node_modules
+dist
+dev-server.log
+dev-server.err
+.env
+.env.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
